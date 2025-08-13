@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=1, initial-scale=1.0">
+    <title>Demo</title>
+    <style>
+        *{
+            margin: 0;
+        }
+        
+        .Hi ul{
+            display: flex;
+            justify-content: space-evenly;
+            background-color: aquamarine;
+            list-style-type: none;
+
+        }
+        .Hi li>a{
+            text-decoration: none;
+            font-style: oblique;
+        }
+        div{
+                background-color: aqua;
+            }
+        #abc td{
+            border: 2px solid red;
+            background-color: aquamarine;
+        }
+        #abc th{
+            border: 2px solid red;
+            background-color: blue;
+        }
+    </style>
+    
+</head>
+<body>
+    <header class="Hi"> 
+        <nav class="bye">
+            <ul>
+                <li><a href="">Home</a></li>
+                <li><a href="">Login</a></li>
+                <li><a href="">User Profile</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div>
+    <h1>MY FIRST PAGE</h1>
+    <p>This is My First Demo work in MCA</p>
+    <img src="./Assets/dp.jpeg" width ="200" height="100"alt="Load">
+    <img src="./Assets/life.png"width ="200" height="100" alt="load">
+    <img src="./Assets/VC.jpg"width ="200" height="100" alt="load">
+    <p>KGiSL is a New environment to me.</p>
+    </div>
+
+    <p>I complete my UG in <mark>Vivekananda College</mark> which is located in Madurai District. VC is an totally Different World inside the Another World.</p>
+
+
+    
+
+    <table id="abc" style="border:2px solid blue">
+        <thead >
+            <tr> 
+                <th>NAME</th>
+                <th>AGE</th>
+                <th>DEPARTMENT</th>
+                <th>HTML</th>
+                <th>CSS</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Alagiri</td>
+                <td>20</td>
+                <td>MCA</td>
+                <td colspan="2">70</td>
+            </tr>
+            <tr>
+                <td>Giri</td>
+                <td>20</td>
+                <td>MBA</td>
+                <td colspan="2">60</td>
+            </tr>
+            <tr>
+                <td>Veera</td>
+                <td>20</td>
+                <td>CS</td>
+                <td colspan="2">30</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

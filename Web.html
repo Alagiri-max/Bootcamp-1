@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        .nav1{
+            width: 40%;
+        }
+        .nav2{
+            width: 50%;
+        }
+
+        .nav2 img{
+            height: 30px;
+            padding-left: 0;
+        }
+
+        #inp{
+            border-radius: 20px;
+            /* background-color: gray; */
+            height: 25px;
+            border: none;
+            padding: 10px;
+            color: black;
+        }
+        .nav1 ul{
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-evenly;
+            text-decoration: none;
+            list-style-type: none;
+            font-weight: bold;
+        }
+        .nav2 ul{
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-evenly;
+            list-style-type: none;
+        }
+
+        .nav1 li:hover{
+            text-decoration: underline;
+        }
+
+        .nav2 li:hover{
+            text-decoration: underline;
+        }
+
+        .full img{
+            margin-top: 55px;
+            height: 80%;
+            width: 100%;
+            cursor: pointer;
+        }
+        .half{
+            margin-top: 100px;
+            padding-left: 100px;
+            font-size:x-large;
+        }
+    
+        .fullnav{
+            color: white;
+            background-color: black;
+            display: flex;
+            justify-content: space-evenly;
+            height: 50px;
+        }
+        header{
+            position: fixed;
+            z-index: 1;
+            top:0;
+            width: 100%;
+        }
+        .full{
+            position: relative;
+        }
+        .half{
+            position: absolute;
+            top: 0;
+            cursor: pointer;
+            
+            
+        }
+        
+        
+        .content1{
+            position: absolute;
+            top: 50px;
+            cursor: pointer;
+            text-align: center;
+            padding-left: 180px;
+        }
+    
+        .content2{
+            position: absolute;
+            top: 50px;
+            cursor: pointer;
+            text-align: center;
+            padding-left: 800px;
+        }
+    
+        .content1 h3{
+            padding-top: 15px;
+        }
+        .content2 h3{
+            padding-top: 15px;
+        }
+        .half p{
+            padding-top: 15px;
+        }
+    
+        .hov1{
+            margin-top: 50px;
+            display: flex;
+            border-radius: 20px;
+            width: 100%;
+            height: 20px;
+            background-color: lightgray;
+            font-size: large;
+            justify-content: space-evenly;
+            padding-bottom: 25px;
+            font-weight: bold;
+        }
+    
+        .hov2{
+            font-weight: bold;
+            margin-top: 50px;
+            margin-left: 30px;
+            border-radius: 20px;
+            display: flex;
+            height: fit-content;
+            width:100%;
+            background-color: lightgray;
+            font-size: large;
+            justify-content: space-evenly;
+            padding-bottom: 15px;
+        }
+
+        
+        .hov{
+            
+            display: flex;
+            
+        }
+        .img{
+            display: flex;
+            padding-top: 10px;
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+        .img img{
+            height: 400px;
+            width: 50%;
+            cursor: pointer;
+        }
+    
+        .img img:hover{
+            transform: scale(1.01);
+    
+        }
+
+        .exp{
+            margin-left: 0px;
+            padding: 100px;
+        }
+        .vid video{
+            width: 100%;
+            height: auto;
+            cursor: pointer;
+        }
+
+        .vid{
+            position: relative;
+            margin: 0;
+            padding: 0;
+        }
+
+        .vidcon {
+            position: absolute;
+            left: 50px;
+            bottom: 110px;
+            color: white;
+            font-size: large;
+            
+        }
+
+        .volume-icon {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 8px;
+            border-radius: 50%;
+            color: white;
+            font-size: 18px;
+            user-select: none;
+            cursor: pointer;
+        }
+        .vidtext {
+            display: flex;
+            justify-content: space-evenly;
+            position: absolute;
+            bottom: 50px;
+            left: 50px;
+            background-color: lightgrey;
+            color: black;
+            font-size: large;
+            padding: 8px;
+            border-radius: 20px;
+            cursor: pointer;
+            width: 150px;
+            align-content: center;
+            
+        }
+        .bot{
+            display: flex;
+            justify-content: space-evenly;
+            padding-top: 0;
+        }
+        .bottom{
+            border-radius: 20px;
+            width: 275px;
+            height: 150px;
+            background-color: lightcyan     ;
+            align-content: center;
+            padding-left: 10px;
+            
+        }
+        
+        footer {
+            margin-top: 20px;
+            background-color: #111;
+            color: #fff;
+            padding: 40px 60px;
+        }
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        .footer-column {
+            flex: 1;
+            min-width: 200px;
+            margin: 10px;
+        }
+        .footer-column h4 {
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+        .footer-column ul {
+            list-style: none;
+            padding: 0;
+        }
+        .footer-column ul li {
+            margin: 8px 0;
+        }
+        .footer-column ul li a {
+            color: #aaa;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .footer-column ul li a:hover {
+            color: #fff;
+        }
+        .contact-info {
+            text-align: right;
+        }
+        .contact-info h3 {
+            margin-bottom: 10px;
+        }
+        .chat-btn {
+            display: inline-block;
+            background-color: white;
+            color: black;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+        .chat-btn:hover {
+            background-color: #ccc;
+        }
+        .footer-bottom {
+            margin-top: 30px;
+            font-size: 12px;
+            text-align: center;
+            border-top: 1px solid #333;
+            padding-top: 15px;
+            color: #888;
+        }
+        .social-icons a {
+            color: #fff;
+            font-size: 18px;
+            margin: 0 8px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+    <header>
+        <div class="fullnav">
+            <nav class="nav1">
+                <ul>
+                    <li><h3>realme</h3></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">Store</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">New Launch</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">Phone</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">Audio</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">Accesories</a></li>
+                </ul>
+            </nav>
+            <nav class="nav2">
+                <ul>
+                    <li><a href="#" style="color: white; text-decoration: none;">Community</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">Support</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">realme UI</a></li>
+                    <li><input type="search" name="search" id="inp" placeholder="Search" ></li>
+                    <li><a href="../login.html"><img src="https://r1.realme.net/general/20240709/17205164136143c84d7c7fb1d43058305ac6cdbe1c6f5.png" alt=""></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <body>
+        
+
+    <div class="full">
+        <img src="https://image01.realme.net/general/20250427/1745738098349165a465b3d2a45ac90aee4a9f65d8812.jpg.webp" alt="Loading">
+        <div class="half">
+            <h1>realme P3 ultra</h1>
+            <h3>Slay, The Ultra Way</h3>
+            <p>Mediatek dimensity 8350 Ultra Chipset <br>Slimmest Quad-Curved Display <br>4K 60fps Video SONY Camera</p>
+            <div class="hov">
+                <div class="hov1">
+                    <p>Buy Now</p>
+                </div>
+                <div class="hov2">
+                    <p>Learn More</p>
+                </div>
+            </div>
+        </div>
+        
+    </div>
+    <div class="img">
+        <img src="https://image01.realme.net/general/20250807/1754580666836942fbb93e02c4e799181ee02e0d151bd.jpg.webp" alt="">
+        <div class="content1">
+            <h1>828 Fan Festival</h1>
+            <h3>Built with You. Celebrate for You.</h3>
+        </div>
+        <img src="https://image01.realme.net/general/20250530/174857333840619f3ebea6e5b47cf927fcedd6b2f75da.jpg.webp" alt="">
+        <div class="content2">
+            <h1>realme Buds Air7 Pro</h1>
+            <h3>The Sound of AI</h3>
+        </div>
+    </div>
+
+    <div class="exp">
+        <h1>realme CollabVerse</h1><br>
+        <div class="vid">
+            <video autoplay muted loop >
+                
+                <source src="https://image01.realme.net/general/20250528/174839646527172af45401a7c413a92b43a5702ef9689.mp4?size=14068235" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="volume-icon">🔊</div>
+            <div class="vidcon">
+                <p><h1>realme GT 7 Dream Edition </h1><br>
+                DRIVEN BY OBSESSION</p>
+            </div>
+            <div class="vidtext">
+                <p>Buy Now</p>
+            </div>
+        </div>
+    </div>
+    <div class="bot">
+
+        <div class="bottom">
+           <h4>Full Range Of Products </h4>
+            All realme latest updates
+        </div>
+        <div class="bottom">
+            <h4>Exclusive Offers</h4> 
+            Exclusive realmer benefits and events
+        </div>
+        <div class="bottom">
+            <h4>realme Coins Reward</h4> 
+            ₹1 Spent = 1 realme Coin (Above ₹15,000)
+        </div>
+        <div class="bottom">
+            <h4>realme VIP</h4> 
+            Enjoy Exclusive VIP Benefits
+        </div>
+    </div>
+    <footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <h4>Products</h4>
+            <ul>
+                <li><a href="#">realme Phones</a></li>
+                <li><a href="#">Smartwatch</a></li>
+                <li><a href="#">Buds</a></li>
+                <li><a href="#">Accessories</a></li>
+                <li><a href="#">realme Care+</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Programs</h4>
+            <ul>
+                <li><a href="#">Student Program</a></li>
+                <li><a href="#">VIP Club</a></li>
+                <li><a href="#">Exchange Program</a></li>
+                <li><a href="#">realme Coins</a></li>
+                <li><a href="#">realme NEXT AI</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Email Us</a></li>
+                <li><a href="#">User Guide</a></li>
+                <li><a href="#">Warranty Policy</a></li>
+                <li><a href="#">Service Centers</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column contact-info">
+            <h3>1800 102 2777</h3>
+            <p>9:00-21:00, MON-SUN<br>Including Holidays</p>
+            <a href="#" class="chat-btn">CHAT SUPPORT</a>
+            <div class="social-icons" style="margin-top: 15px;">
+                <a href="#">🔵</a>
+                <a href="#">❌</a>
+                <a href="#">▶</a>
+                <a href="#">📸</a>
+                <a href="#">💬</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        India ( English / INR ) © 2018-2025 realme. All Rights Reserved.  
+        | E-waste Management | Integrity and Anti-corruption | Privacy Policy | Terms of Sales | Warranty Terms
+    </div>
+</footer>
+</body>
+</html>
