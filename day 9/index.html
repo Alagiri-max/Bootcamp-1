@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Page</title>
+    <style>
+        *{
+            margin: 0;
+            padding:0;
+        }
+       
+
+        header{
+            position: fixed;
+            z-index: 1;
+            top:0;
+            width: 100%;
+        }
+
+        .fullnav{
+            color: white;
+            background-color: black;
+            display: flex;
+            justify-content: space-evenly;
+            height: 50px;
+        }
+
+        .nav1{
+            width: 40%;
+        }
+        .nav2{
+            width: 50%;
+        }
+
+        .nav2 img{
+            height: 30px;
+            padding-left: 0;
+        }
+
+        #inp{
+            border-radius: 20px;
+            /* background-color: gray; */
+            height: 25px;
+            border: none;
+            padding: 10px;
+            color: black;
+        }
+        .nav1 ul{
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-evenly;
+            text-decoration: none;
+            list-style-type: none;
+            font-weight: bold;
+            font-size: small;
+        }
+        .nav2 ul{
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-evenly;
+            list-style-type: none;
+            font-size: small;
+        }
+
+        .nav1 li:hover{
+            text-decoration: underline;
+        }
+
+        .nav2 li:hover{
+            text-decoration: underline;
+        } 
+
+
+        #bgimage{
+            transition-duration: 1s;
+            position: relative;
+            background-image: url("./Assets/clark-tibbs-oqStl2L5oxI-unsplash.jpg");
+            /* background-color: black;*/
+            height:100vh;
+            width:100%;
+            background-size:cover;
+            background-repeat: no-repeat;
+
+        }
+        .mini img{
+            height: 90px;
+            width: 150px;
+            opacity: 0.5;
+            border-radius: 20px;
+        }
+
+        .mini img:hover{
+            transform: scale(1.2);
+            cursor:pointer;
+            opacity: 100;
+            border-radius: 20px;
+        }
+
+        .mini{  
+            display: flex;
+            position: absolute;
+            bottom: 50px;
+            right: 80px;
+
+        }
+
+        .mini .active{
+            opacity: 100;
+        }
+
+
+        .cards{
+            border-radius: 10px;
+            height: 400px;
+            width: 250px;
+            box-shadow: 5px 5px 20px red;
+            margin: 10px;
+            background-color: black;
+            color: white;
+            
+        }
+        .cards img{
+            height: 80%;
+            width: 100%;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+        .con{
+            display: flex;
+            justify-content: space-evenly;
+            flex-wrap: wrap;
+            
+        }
+        
+        .cards:hover{
+             transform: scale(1.05);  /*show the action to the user where the cursor is pointed */
+        }
+        
+        body{
+            background-color: aqua;
+        }
+
+        .text{
+            padding: 20px;
+        }
+
+        footer {
+            margin-top: 20px;
+            background-color: #111;
+            color: #fff;
+            padding: 40px 60px;
+            margin: 0;
+        }
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+        .footer-column {
+            flex: 1;
+            min-width: 200px;
+            margin: 10px;
+        }
+        .footer-column h4 {
+            margin-bottom: 15px;
+            font-size: 16px;
+        }
+        .footer-column ul {
+            list-style: none;
+            padding: 0;
+        }
+        .footer-column ul li {
+            margin: 8px 0;
+        }
+        .footer-column ul li a {
+            color: #aaa;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .footer-column ul li a:hover {
+            color: #fff;
+        }
+        .contact-info {
+            text-align: right;
+        }
+        .contact-info h3 {
+            margin-bottom: 10px;
+        }
+        .chat-btn {
+            display: inline-block;
+            background-color: white;
+            color: black;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+        .chat-btn:hover {
+            background-color: #ccc;
+        }
+        .footer-bottom {
+            margin-top: 30px;
+            font-size: 12px;
+            text-align: center;
+            border-top: 1px solid #333;
+            padding-top: 15px;
+        }
+
+        @media screen and (min-width:500px){
+            header{
+            position: fixed;
+            z-index: 1;
+            top:0;
+            width: 100%;
+        }
+
+        .fullnav{
+            color: white;
+            background-color: black;
+            display: flex;
+            justify-content: space-evenly;
+            height: 50px;
+        }
+
+        .nav1{
+            width: 40%;
+        }
+        .nav2{
+            width: 50%;
+        }
+
+        .nav2 img{
+            height: 30px;
+            padding-left: 0;
+        }
+
+        #inp{
+            border-radius: 20px;
+            /* background-color: gray; */
+            height: 25px;
+            border: none;
+            padding: 10px;
+            color: black;
+        }
+        .nav1 ul{
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-evenly;
+            text-decoration: none;
+            list-style-type: none;
+            font-weight: bold;
+            font-size: large;
+        }
+        .nav2 ul{
+            margin-top: 15px;
+            display: flex;
+            justify-content: space-evenly;
+            list-style-type: none;
+            font-size: large;
+        }
+
+        .nav1 li:hover{
+            text-decoration: underline;
+        }
+
+        .nav2 li:hover{
+            text-decoration: underline;
+        }
+        }
+    </style>
+    
+</head>
+<body>
+     <header>
+        <div class="fullnav">
+            <nav class="nav1">
+                <ul>
+                    <li><h3>realme</h3></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">Store</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">New Launch</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">Phone</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">Audio</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">Accesories</a></li>
+                </ul>
+            </nav>
+            <nav class="nav2">
+                <ul>
+                    <li><a href="#" style="color: white; text-decoration: none;">Community</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">Support</a></li>
+                    <li><a href="#" style="color: white; text-decoration: none;">realme UI</a></li>
+                    <li><input type="search" name="search" id="inp" placeholder="Search" ></li>
+                    <li><a href="../Day 2/login.html"><img src="https://r1.realme.net/general/20240709/17205164136143c84d7c7fb1d43058305ac6cdbe1c6f5.png" alt=""></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+     <div id="bgimage">
+        <div class="mini">
+            <img class="img active" onclick="change(0)" src="./Assets/clark-tibbs-oqStl2L5oxI-unsplash.jpg" alt="Loading">
+            <img class="img" onclick="change(1)" src="./Assets/john-towner-JgOeRuGD_Y4-unsplash.jpg" alt="Loading">
+            <img class="img" onclick="change(2)" src="./Assets/piermanuele-sberni-m189JN5adtU-unsplash.jpg" alt="Loading">
+            <img class="img" onclick="change(3)" src="./Assets/Spiderman background.jpeg" alt="Loading">
+        </div>
+        
+       
+</div>
+<script src="./landing.js"></script>
+<div class="text">
+    <h1 style="text-align: center;">My Cards</h1>
+</div>
+<div class="con">
+    <div class="cards">
+        <img src="../day 1/Assets/football.avif" alt="Loading">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Libero, ea.
+    </div>
+    <div class="cards">
+        <img src="../day 1/Assets/dp.jpeg" alt="Loading">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Libero, ea.
+    </div><div class="cards">
+        <img src="../day 1/Assets/life.png" alt="Loading">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Libero, ea.
+    </div><div class="cards">
+        <img src="../day 1/Assets/VC.jpg" alt="Loading">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Libero, ea.
+    </div><div class="cards">
+        <img src="../day 1/Assets/football.avif" alt="Loading">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Libero, ea.
+    </div>
+    <div class="cards">
+        <img src="../day 1/Assets/dp.jpeg" alt="Loading">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Libero, ea.
+    </div><div class="cards">
+        <img src="../day 1/Assets/life.png" alt="Loading">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Libero, ea.
+    </div><div class="cards">
+        <img src="../day 1/Assets/VC.jpg" alt="Loading">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Libero, ea.
+    </div>
+    </div>
+<footer>
+    <div class="footer-container">
+        <div class="footer-column">
+            <h4>Products</h4>
+            <ul>
+                <li><a href="#">realme Phones</a></li>
+                <li><a href="#">Smartwatch</a></li>
+                <li><a href="#">Buds</a></li>
+                <li><a href="#">Accessories</a></li>
+                <li><a href="#">realme Care+</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Programs</h4>
+            <ul>
+                <li><a href="#">Student Program</a></li>
+                <li><a href="#">VIP Club</a></li>
+                <li><a href="#">Exchange Program</a></li>
+                <li><a href="#">realme Coins</a></li>
+                <li><a href="#">realme NEXT AI</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column">
+            <h4>Support</h4>
+            <ul>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Email Us</a></li>
+                <li><a href="#">User Guide</a></li>
+                <li><a href="#">Warranty Policy</a></li>
+                <li><a href="#">Service Centers</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-column contact-info">
+            <h3>1800 102 2777</h3>
+            <p>9:00-21:00, MON-SUN<br>Including Holidays</p>
+            <a href="#" class="chat-btn">CHAT SUPPORT</a>
+            <div class="social-icons" style="margin-top: 15px;">
+                <a href="#">🔵</a>
+                <a href="#">❌</a>
+                <a href="#">▶</a>
+                <a href="#">📸</a>
+                <a href="#">💬</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        India ( English / INR ) © 2018-2025 realme. All Rights Reserved.  
+        | E-waste Management | Integrity and Anti-corruption | Privacy Policy | Terms of Sales | Warranty Terms
+    </div>
+</footer>
+</body>
+</html>

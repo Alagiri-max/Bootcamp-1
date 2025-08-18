@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        #bgimage{
+            transition-duration: 1s;
+            position: relative;
+            background-image: url("./Assets/clark-tibbs-oqStl2L5oxI-unsplash.jpg");
+            /* background-color: black; */
+            height:100vh;
+            width:100%;
+            background-size:cover;
+            background-repeat: no-repeat;
+
+        }
+        .mini img{
+            height: 90px;
+            width: 150px;
+            opacity: 0.5;
+            border-radius: 20px;
+        }
+
+        .mini img:hover{
+            transform: scale(1.2);
+            cursor:pointer;
+            opacity: 100;
+            border-radius: 20px;
+        }
+
+        .mini{  
+            display: flex;
+            position: absolute;
+            bottom: 50px;
+            right: 80px;
+
+        }
+
+        .mini .active{
+            opacity: 100;
+        }
+
+        /* #Arr1{
+            position: absolute;
+            top: 40%;
+            right: 0;
+            height: 80px;
+            width: 150px;
+        }
+        #Arr2{
+            position: absolute;
+            top: 40%;
+            left: 0;
+            height: 80px;
+            width: 150px;
+            rotate: y 180deg;
+        } */
+    </style>
+</head>
+<body>
+    <div id="bgimage">
+        
+        <!-- <div class="arrow">
+            <img onclick="nextimg()"  id="Arr1" src="data:image/png;base64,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" alt="Loading">
+            <img onclick="previmg()" id="Arr2" src="data:image/png;base64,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" alt="Loading">
+        </div> -->
+
+        <div class="mini">
+            <img class="img active" onclick="change(0)" src="./Assets/clark-tibbs-oqStl2L5oxI-unsplash.jpg" alt="Loading">
+            <img class="img" onclick="change(1)" src="./Assets/john-towner-JgOeRuGD_Y4-unsplash.jpg" alt="Loading">
+            <img class="img" onclick="change(2)" src="./Assets/piermanuele-sberni-m189JN5adtU-unsplash.jpg" alt="Loading">
+            <img class="img" onclick="change(3)" src="./Assets/Spiderman background.jpeg" alt="Loading">
+        </div>
+        
+       
+</div>
+<script src="./landing.js"></script>
+</body>
+</html>
